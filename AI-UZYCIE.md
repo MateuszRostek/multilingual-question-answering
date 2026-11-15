@@ -1,0 +1,1 @@
+narzędzia AI nie były używane
