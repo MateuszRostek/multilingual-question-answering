@@ -41,3 +41,6 @@ wandb/
 .env
 .env.*
 !.env.example
+
+# Local experimental notebooks
+notebooks/playground/

@@ -1,3 +1,5 @@
 # Multilingual Question Answering
 
-multilingual-question-answering
+Autor: Mateusz Rostek  
+Numer albumu: 64837  
+e-mail: dsw64837@student.ideis.pl  
